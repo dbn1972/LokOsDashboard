@@ -1,0 +1,94 @@
+{
+  "status": "success",
+  "data": {
+    "months": [
+      {
+        "month": "Apr",
+        "income": 72000,
+        "seasonalIndex": 76.6,
+        "enterprises": 1850000,
+        "marketSales": 14200000000
+      },
+      {
+        "month": "May",
+        "income": 68000,
+        "seasonalIndex": 72.3,
+        "enterprises": 1820000,
+        "marketSales": 12800000000
+      },
+      {
+        "month": "Jun",
+        "income": 75000,
+        "seasonalIndex": 79.8,
+        "enterprises": 1890000,
+        "marketSales": 15500000000
+      },
+      {
+        "month": "Jul",
+        "income": 82000,
+        "seasonalIndex": 87.2,
+        "enterprises": 1950000,
+        "marketSales": 17200000000
+      },
+      {
+        "month": "Aug",
+        "income": 88000,
+        "seasonalIndex": 93.6,
+        "enterprises": 2020000,
+        "marketSales": 18900000000
+      },
+      {
+        "month": "Sep",
+        "income": 95000,
+        "seasonalIndex": 101.1,
+        "enterprises": 2100000,
+        "marketSales": 21200000000
+      },
+      {
+        "month": "Oct",
+        "income": 105000,
+        "seasonalIndex": 111.7,
+        "enterprises": 2180000,
+        "marketSales": 24800000000
+      },
+      {
+        "month": "Nov",
+        "income": 98000,
+        "seasonalIndex": 104.3,
+        "enterprises": 2150000,
+        "marketSales": 22500000000
+      },
+      {
+        "month": "Dec",
+        "income": 92000,
+        "seasonalIndex": 97.9,
+        "enterprises": 2100000,
+        "marketSales": 20100000000
+      },
+      {
+        "month": "Jan",
+        "income": 85000,
+        "seasonalIndex": 90.4,
+        "enterprises": 2050000,
+        "marketSales": 18200000000
+      },
+      {
+        "month": "Feb",
+        "income": 88000,
+        "seasonalIndex": 93.6,
+        "enterprises": 2070000,
+        "marketSales": 19000000000
+      },
+      {
+        "month": "Mar",
+        "income": 94000,
+        "seasonalIndex": 100.0,
+        "enterprises": 2120000,
+        "marketSales": 21500000000
+      }
+    ],
+    "peakMonth": "Oct",
+    "troughMonth": "May",
+    "seasonalVariation": 54.4
+  }
+}

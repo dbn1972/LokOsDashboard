@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "BLOCK_LAKHPATI_OVERVIEW_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "block",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 85000,
+    "pld_members": 25000,
+    "verified_lakhpati": 22000,
+    "income_based_lakhpati": 3000,
+    "average_annual_income": 95000,
+    "reporting_completion_percent": 91.0
+  },
+  "data": [
+    {
+      "block_id": "B001",
+      "block_name": "Sarojini Nagar",
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "total_members": 18500,
+      "pld_members": 5400,
+      "verified_lakhpati": 4800,
+      "income_based_lakhpati": 600,
+      "average_annual_income": 97000,
+      "reporting_completion_percent": 93.5
+    },
+    {
+      "block_id": "B002",
+      "block_name": "Bakshi Ka Talab",
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "total_members": 16200,
+      "pld_members": 4700,
+      "verified_lakhpati": 4100,
+      "income_based_lakhpati": 600,
+      "average_annual_income": 94000,
+      "reporting_completion_percent": 90.1
+    },
+    {
+      "block_id": "B003",
+      "block_name": "Malihabad",
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "total_members": 14800,
+      "pld_members": 4300,
+      "verified_lakhpati": 3800,
+      "income_based_lakhpati": 500,
+      "average_annual_income": 91500,
+      "reporting_completion_percent": 88.7
+    },
+    {
+      "block_id": "B004",
+      "block_name": "Mohanlalganj",
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "total_members": 15500,
+      "pld_members": 4500,
+      "verified_lakhpati": 3950,
+      "income_based_lakhpati": 550,
+      "average_annual_income": 93000,
+      "reporting_completion_percent": 89.4
+    }
+  ]
+}

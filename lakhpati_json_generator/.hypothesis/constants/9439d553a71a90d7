@@ -1,0 +1,4 @@
+# file: /Users/debabratanayak_1/Documents/LokOS-dashboard-analytics/lakhpati_json_generator/transformers/social_inclusion_transformer.py
+# hypothesis_version: 6.141.1
+
+[0.0, 100, 'Non-PVTG', 'Non-PWD', 'PVTG', 'PWD', 'active_status', 'age_group', 'annual_income', 'category', 'district', 'gender', 'gender_distribution', 'is_income_lakhpati', 'is_verified_lakhpati', 'mean', 'member_code', 'members', 'nunique', 'percent', 'pvtg', 'pvtg_distribution', 'pvtg_members', 'pwd', 'pwd_distribution', 'pwd_members', 'social_category', 'state', 'sum', 'total_members', 'verified_lakhpati']

@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "NATIONAL_LAKHPATI_OVERVIEW_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "national",
+    "state_code": null,
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 3200000,
+    "pld_members": 945000,
+    "verified_lakhpati": 820000,
+    "income_based_lakhpati": 125000,
+    "national_average_income": 94000,
+    "total_annual_income": 300800000000,
+    "reporting_completion_percent": 78.4
+  },
+  "data": [
+    {
+      "state_code": "UP",
+      "state_name": "Uttar Pradesh",
+      "total_members": 425000,
+      "pld_members": 125000,
+      "verified_lakhpati": 110000,
+      "income_based_lakhpati": 15000,
+      "average_annual_income": 92000,
+      "reporting_completion_percent": 87.5
+    },
+    {
+      "state_code": "AP",
+      "state_name": "Andhra Pradesh",
+      "total_members": 380000,
+      "pld_members": 118000,
+      "verified_lakhpati": 105000,
+      "income_based_lakhpati": 13000,
+      "average_annual_income": 98500,
+      "reporting_completion_percent": 91.2
+    },
+    {
+      "state_code": "MP",
+      "state_name": "Madhya Pradesh",
+      "total_members": 310000,
+      "pld_members": 89000,
+      "verified_lakhpati": 78000,
+      "income_based_lakhpati": 11000,
+      "average_annual_income": 88000,
+      "reporting_completion_percent": 74.3
+    },
+    {
+      "state_code": "RJ",
+      "state_name": "Rajasthan",
+      "total_members": 275000,
+      "pld_members": 76000,
+      "verified_lakhpati": 68000,
+      "income_based_lakhpati": 8000,
+      "average_annual_income": 85000,
+      "reporting_completion_percent": 69.8
+    },
+    {
+      "state_code": "OD",
+      "state_name": "Odisha",
+      "total_members": 290000,
+      "pld_members": 82000,
+      "verified_lakhpati": 72000,
+      "income_based_lakhpati": 10000,
+      "average_annual_income": 91000,
+      "reporting_completion_percent": 82.1
+    },
+    {
+      "state_code": "JH",
+      "state_name": "Jharkhand",
+      "total_members": 195000,
+      "pld_members": 54000,
+      "verified_lakhpati": 47000,
+      "income_based_lakhpati": 7000,
+      "average_annual_income": 83000,
+      "reporting_completion_percent": 65.4
+    },
+    {
+      "state_code": "BR",
+      "state_name": "Bihar",
+      "total_members": 350000,
+      "pld_members": 98000,
+      "verified_lakhpati": 86000,
+      "income_based_lakhpati": 12000,
+      "average_annual_income": 79000,
+      "reporting_completion_percent": 71.6
+    },
+    {
+      "state_code": "WB",
+      "state_name": "West Bengal",
+      "total_members": 265000,
+      "pld_members": 74000,
+      "verified_lakhpati": 65000,
+      "income_based_lakhpati": 9000,
+      "average_annual_income": 87500,
+      "reporting_completion_percent": 76.9
+    }
+  ]
+}

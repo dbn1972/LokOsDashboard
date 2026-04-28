@@ -1,0 +1,415 @@
+You are a world-class UI/UX designer, dashboard design expert, government analytics consultant, and design system architect.
+
+Design a premium, production-ready Figma dashboard for the Lakhpati Didi scheme under the Ministry of Rural Development.
+
+The dashboard should act as a national mission-control center for monitoring SHG women’s progress toward achieving ₹1,00,000+ annual income. It must be suitable for senior ministry officials, NRLM leadership, state mission teams, district program managers, block-level officials, and policy/data analysts.
+
+This should not look like a basic MIS dashboard. It should look like a modern, executive-grade, data-rich, decision-intelligence platform for a national rural development mission.
+
+Use the Dashboard Design BRD as the source of truth.
+
+Core Design Objective:
+Create a clean, premium, trustworthy, government-grade analytics dashboard that helps users:
+1. Track Potential Lakhpati Didi identification progress
+2. Monitor current and cumulative Lakhpati Didi achievement
+3. Identify high-performing and lagging states/districts/blocks
+4. Analyze income growth, income bands, and income diversification
+5. Track enterprise performance across farm and non-farm sectors
+6. Monitor credit access, loan utilization, and overdue risk
+7. Analyze market linkage, Mela App usage, and digital sales
+8. Understand demographic inclusion and vulnerability
+9. Identify intervention priorities
+10. Improve data quality and governance
+
+Figma Deliverables:
+Create a complete Figma design system and dashboard prototype including:
+
+1. Design System
+- Color palette
+- Typography scale
+- Spacing system
+- Grid system
+- Icon style
+- Button styles
+- Form controls
+- Dropdowns
+- Filter chips
+- KPI cards
+- Alert badges
+- Insight cards
+- Table styles
+- Map components
+- Chart containers
+- Empty states
+- Loading states
+- Error states
+
+2. Dashboard Screens
+Design the following dashboard pages:
+
+A. Executive Overview
+B. Lakhpati Progress Tracking
+C. Income Insights
+D. Enterprise Insights
+E. Credit and Financial Inclusion
+F. Market Linkage and Mela App Analytics
+G. Demographic and Inclusion Insights
+H. Time-Based Trends
+I. Geographic Performance
+J. Intervention and Decision Support
+K. Data Quality and Governance
+
+3. Layout Requirements
+Use a modern dashboard layout with:
+- Left sidebar navigation
+- Top header with dashboard title, date range, user role, and export actions
+- Global filter bar
+- KPI summary strip
+- Main content area
+- Right-side insight/recommendation panel where useful
+- Breadcrumb drilldown navigation
+- Responsive layout for desktop, tablet, and large display screens
+
+4. Visual Style
+The design should feel:
+- Premium
+- Clean
+- Government-grade
+- Executive
+- Data-rich but not cluttered
+- Accessible
+- Trustworthy
+- Suitable for senior review meetings
+
+Use the following color semantics:
+- Green: achievement, income growth, positive progress
+- Amber: caution, moderate risk
+- Red: underperformance, overdue, urgent risk
+- Blue: neutral information and program metrics
+- Purple: digital adoption and market linkage
+- Grey: unavailable, inactive, or missing data
+
+Use Indian visual context subtly, but avoid decorative clutter. The dashboard should feel official and modern, not overly ornamental.
+
+5. Executive Overview Screen
+Design a national-level command center.
+
+Include these KPI cards:
+- Total Potential Lakhpati Didis identified
+- Target Potential Lakhpati Didis
+- PLD identification progress %
+- Current Lakhpati Didis
+- % women achieving Lakhpati status
+- Cumulative Lakhpati achievement
+- New Lakhpati Didis this month/quarter
+- Non-Lakhpati gap
+- Average annual income
+- Median annual income
+- Total credit mobilized
+- % households accessing credit
+- % enterprises with market linkage
+- Total digital sales through Mela/digital platforms
+- Digital app adoption rate
+
+Each KPI card should include:
+- KPI name
+- Main value
+- Previous-period comparison
+- Mini sparkline
+- Target progress indicator
+- Red/amber/green status
+- Tooltip icon for formula and rationale
+
+Main visuals:
+- India map showing state-wise Lakhpati achievement rate
+- Conversion funnel: Target PLDs → Identified PLDs → Active Participants → Income Growing → Current Lakhpati Didis
+- Line chart for cumulative Lakhpati achievement
+- Top and bottom performing states/districts table
+- Insight cards showing key alerts and opportunities
+
+6. Lakhpati Progress Screen
+Design a progress tracking page showing:
+- PLDs identified vs target
+- Current Lakhpati Didis
+- Cumulative Lakhpati Didis
+- New Lakhpati Didis by month/quarter
+- Average time taken to reach ₹1 lakh
+- Remaining PLDs yet to achieve Lakhpati status
+
+Include:
+- Funnel chart
+- Cohort chart showing quarters taken to achieve Lakhpati status
+- Period-wise bar chart
+- Achievement trend line
+- Geography drilldown table
+- Map-based performance view
+
+Clearly separate:
+- Current Lakhpati Didis = women currently earning ₹1,00,000+ annually
+- Cumulative Lakhpati Didis = women who have ever crossed ₹1,00,000 annual income
+
+7. Income Insights Screen
+Design a page for income analytics.
+
+Include KPIs:
+- Average annual income
+- Median annual income
+- Annual income growth rate
+- Income distribution
+- Income diversification index
+- Monthly/quarterly income trend
+- Seasonal performance index
+
+Visuals:
+- Income distribution histogram
+- Income band waterfall
+- Average vs median income comparison
+- Income trend line chart
+- Stacked income source mix chart
+- Seasonal performance heatmap
+- Income growth ranking by geography
+
+Income bands:
+- Below ₹50,000
+- ₹50,000–₹75,000
+- ₹75,000–₹1,00,000
+- ₹1,00,000–₹1,50,000
+- ₹1,50,000+
+
+Use Indian number formatting:
+- ₹1.25 lakh
+- ₹10.4 crore
+- ₹98,000
+
+8. Enterprise Insights Screen
+Design a page for farm and non-farm enterprise performance.
+
+Include KPIs:
+- % households with farm enterprises
+- % households with non-farm enterprises
+- Average income by enterprise type
+- Enterprise productivity index
+- Enterprise growth rate
+- Top performing sectors
+- Underperforming enterprise ratio
+- Scale-up potential score
+
+Visuals:
+- Enterprise category treemap
+- Bar chart for average income by enterprise type
+- Scatter plot: income vs growth vs scale-up potential
+- Top and bottom enterprise ranking table
+- Enterprise performance map
+- Underperforming enterprise heatmap
+
+Enterprise categories:
+- Agriculture
+- Livestock
+- Dairy
+- Poultry
+- Fisheries
+- Handicrafts
+- Food processing
+- Retail
+- Services
+- Other non-farm activities
+
+9. Credit and Financial Inclusion Screen
+Design a page for credit analytics.
+
+Include KPIs:
+- % households accessing credit
+- Total credit mobilized
+- Loan utilization rate
+- NPA/overdue ratio
+- Credit-to-income ratio
+- Loan disbursement trend
+
+Visuals:
+- Credit funnel: Eligible → Applied → Approved → Disbursed → Utilized
+- Loan disbursement time series
+- Overdue/NPA risk heatmap
+- Scatter plot: loan amount vs income growth
+- Credit-linked vs non-credit-linked household comparison
+- District ranking by credit access and overdue risk
+
+Risk flags:
+- High credit-to-income ratio
+- Low loan utilization
+- High overdue ratio
+- Loan received but no income growth
+- Low credit access in high-potential geographies
+
+10. Market Linkage and Mela App Screen
+Design a market and digital platform analytics page.
+
+Include KPIs:
+- % enterprises with market linkage
+- Total sales through digital platforms
+- Average order value
+- Market access growth rate
+- Active users / registered users
+- Digital app adoption trend
+
+Visuals:
+- Digital sales trend
+- Adoption funnel: Registered → Active → Seller → Repeat Seller
+- Market-linked vs non-market-linked income comparison
+- Average order value trend
+- Top product/enterprise category ranking
+- Market linkage penetration map
+
+11. Demographic and Inclusion Screen
+Design an inclusion analytics page.
+
+Include:
+- Participation by demographic group
+- Education-level distribution
+- Enterprise uptake by age group
+- Vulnerability index
+- Lakhpati achievement by demographic group
+- Credit access by vulnerable group
+- Market linkage by demographic group
+
+Visuals:
+- Donut charts
+- Bar charts
+- Age group vs enterprise uptake matrix
+- Vulnerability heatmap
+- Group-wise achievement comparison
+
+12. Geographic Performance Screen
+Design a map-first drilldown experience.
+
+Hierarchy:
+India → State → District → Block → Village → SHG → Household → Individual Woman
+
+Include:
+- India map
+- State/district/block drilldown
+- Top and bottom geography ranking
+- Performance heatmap
+- Two-geography comparison view
+
+Metrics:
+- PLD identification progress
+- Lakhpati achievement rate
+- Income growth rate
+- Credit access
+- Market linkage
+- Enterprise growth
+- Overdue risk
+- Digital adoption
+- Data completeness
+
+13. Intervention and Decision Support Screen
+Design an AI-style recommendation panel.
+
+Classify geographies, SHGs, households, and enterprises into:
+- High performing
+- On track
+- Needs credit support
+- Needs market linkage
+- Needs enterprise training
+- High overdue risk
+- High scale-up potential
+- High vulnerability
+- Data quality issue
+
+Each recommendation card should show:
+- Problem detected
+- Evidence
+- Suggested intervention
+- Priority: High / Medium / Low
+- Responsible level: Ministry / State / District / Block
+- Expected impact
+
+Example insight:
+“District X has strong PLD identification but weak Lakhpati conversion. Suggested action: Review enterprise support and credit linkage gaps. Priority: High.”
+
+14. Data Quality and Governance Screen
+Design a data health page.
+
+Track:
+- Data completeness %
+- Data freshness
+- Last refresh date
+- Source-wise sync status
+- Missing income records
+- Duplicate individual/household records
+- Stale records
+- Outlier income values
+- Missing enterprise type
+- Missing loan utilization data
+- Inconsistent geography mapping
+- Incomplete Mela App linkage
+- Records without SHG mapping
+
+Show source sync cards for:
+- LokOS App
+- DAR App
+- Bank Loan App
+- Mela App
+- SHG records
+
+15. Global Filters
+Create a reusable global filter component with:
+- State
+- District
+- Block
+- Village
+- SHG
+- Time period
+- Financial year
+- Enterprise type
+- Enterprise category
+- Income band
+- Lakhpati status
+- Credit status
+- Market linkage status
+- Digital app status
+- Demographic group
+- Vulnerability category
+- Data quality status
+
+16. Interaction Design
+Show interaction states for:
+- KPI click-to-drilldown
+- Map click filtering
+- Hover tooltips
+- Active filters
+- Table sorting
+- Search within tables
+- Export menu
+- Compare two geographies
+- Switch between absolute values and percentages
+- Breadcrumb drilldown
+- Reset filters
+- Empty state
+- Error state
+- Loading skeleton
+
+17. Accessibility
+Ensure:
+- High contrast
+- Clear typography
+- Color-blind safe status indicators
+- Tooltips for formulas
+- Readable labels on charts
+- Keyboard navigability
+- Responsive behavior
+
+18. Final Figma Output
+Produce:
+- High-fidelity desktop dashboard screens
+- Tablet-responsive variations for key screens
+- Component library
+- Design tokens
+- Prototype flow
+- Interaction notes
+- Developer handoff notes
+- Sample data labels
+- KPI tooltip content
+- Empty, loading, and error states
+
+The final design should help government decision-makers move from monitoring to action.

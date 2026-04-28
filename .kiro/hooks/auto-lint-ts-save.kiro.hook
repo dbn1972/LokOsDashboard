@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "name": "Auto-lint on TypeScript Save",
+  "description": "Runs ESLint on TypeScript/TSX files whenever they are saved, helping catch lint errors and type issues early",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "**/*.ts",
+      "**/*.tsx"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "pnpm exec tsc --noEmit",
+    "timeout": 60
+  }
+}

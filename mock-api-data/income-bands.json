@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "data": {
+    "bands": [
+      {
+        "band": "Below ₹50,000",
+        "count": 485000,
+        "percentage": 15.2
+      },
+      {
+        "band": "₹50,000-₹75,000",
+        "count": 845000,
+        "percentage": 26.4
+      },
+      {
+        "band": "₹75,000-₹1,00,000",
+        "count": 680000,
+        "percentage": 21.3
+      },
+      {
+        "band": "₹1,00,000-₹1,50,000",
+        "count": 725000,
+        "percentage": 22.7
+      },
+      {
+        "band": "₹1,50,000+",
+        "count": 465000,
+        "percentage": 14.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "FILTER_MASTER",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "national",
+    "state_code": null,
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": null,
+  "data": {
+    "states": [
+      {"state_code": "UP", "state_name": "Uttar Pradesh", "state_id": "9"},
+      {"state_code": "AP", "state_name": "Andhra Pradesh", "state_id": "28"},
+      {"state_code": "MP", "state_name": "Madhya Pradesh", "state_id": "23"},
+      {"state_code": "RJ", "state_name": "Rajasthan", "state_id": "8"},
+      {"state_code": "OD", "state_name": "Odisha", "state_id": "21"},
+      {"state_code": "JH", "state_name": "Jharkhand", "state_id": "20"},
+      {"state_code": "BR", "state_name": "Bihar", "state_id": "10"},
+      {"state_code": "WB", "state_name": "West Bengal", "state_id": "19"}
+    ],
+    "districts_by_state": {
+      "UP": [
+        {"district_id": "D001", "district_name": "Lucknow"},
+        {"district_id": "D002", "district_name": "Varanasi"},
+        {"district_id": "D003", "district_name": "Agra"},
+        {"district_id": "D004", "district_name": "Kanpur"},
+        {"district_id": "D005", "district_name": "Allahabad"}
+      ],
+      "AP": [
+        {"district_id": "2001", "district_name": "Visakhapatnam"},
+        {"district_id": "2002", "district_name": "Krishna"},
+        {"district_id": "2003", "district_name": "Guntur"}
+      ]
+    },
+    "valid_fy_quarter_combinations": [
+      {"fy": "2024-2025", "quarters": ["Q1", "Q2", "Q3", "Q4"]},
+      {"fy": "2025-2026", "quarters": ["Q1", "Q2", "Q3", "Q4"]}
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "status": "success",
+  "data": {
+    "ageGroups": [
+      {
+        "ageGroup": "18-25",
+        "count": 384000,
+        "percentage": 12
+      },
+      {
+        "ageGroup": "26-35",
+        "count": 1088000,
+        "percentage": 34
+      },
+      {
+        "ageGroup": "36-45",
+        "count": 960000,
+        "percentage": 30
+      },
+      {
+        "ageGroup": "46-55",
+        "count": 576000,
+        "percentage": 18
+      },
+      {
+        "ageGroup": "56+",
+        "count": 192000,
+        "percentage": 6
+      }
+    ],
+    "education": [
+      {
+        "level": "No Formal Education",
+        "count": 640000,
+        "percentage": 20
+      },
+      {
+        "level": "Primary (1-5)",
+        "count": 768000,
+        "percentage": 24
+      },
+      {
+        "level": "Middle (6-8)",
+        "count": 896000,
+        "percentage": 28
+      },
+      {
+        "level": "Secondary (9-12)",
+        "count": 640000,
+        "percentage": 20
+      },
+      {
+        "level": "Graduate & Above",
+        "count": 256000,
+        "percentage": 8
+      }
+    ],
+    "socialCategory": [
+      {
+        "category": "Scheduled Caste (SC)",
+        "count": 768000,
+        "percentage": 24
+      },
+      {
+        "category": "Scheduled Tribe (ST)",
+        "count": 480000,
+        "percentage": 15
+      },
+      {
+        "category": "Other Backward Class (OBC)",
+        "count": 1280000,
+        "percentage": 40
+      },
+      {
+        "category": "General",
+        "count": 672000,
+        "percentage": 21
+      }
+    ]
+  }
+}

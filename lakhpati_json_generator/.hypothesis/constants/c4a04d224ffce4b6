@@ -1,0 +1,4 @@
+# file: /Users/debabratanayak_1/Documents/LokOS-dashboard-analytics/lakhpati_json_generator/utils/date_utils.py
+# hypothesis_version: 6.141.1
+
+['%Y-%m-%dT%H:%M:%SZ', '-', 'Apr-Jun', 'Jan-Mar', 'Jul-Sep', 'Oct-Dec', 'Q1', 'Q2', 'Q3', 'Q4']

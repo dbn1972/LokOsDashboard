@@ -1,0 +1,139 @@
+{
+  "status": "success",
+  "data": {
+    "insights": [
+      {
+        "id": "insight-001",
+        "title": "High Conversion Opportunity in ₹75K-₹1L Band",
+        "description": "680,000 women earning ₹75K-₹1L are closest to Lakhpati status. Targeted support could convert 45% within 6 months.",
+        "impact": "high",
+        "type": "opportunity",
+        "metric": "680K potential converters",
+        "recommendedActions": [
+          "Provide skill upgrade training in high-growth sectors",
+          "Facilitate credit access for enterprise expansion",
+          "Connect to better markets and digital platforms",
+          "Offer mentorship from successful Lakhpati Didis"
+        ],
+        "estimatedBenefit": 306000,
+        "priority": "high",
+        "affectedStates": ["Uttar Pradesh", "Bihar", "West Bengal"],
+        "category": "lakhpati-progress"
+      },
+      {
+        "id": "insight-002",
+        "title": "Food Processing Sector Momentum",
+        "description": "Food processing shows 28% growth with ₹1.25L average income. Scale-up potential identified in 12 high-performing districts.",
+        "impact": "medium",
+        "type": "trend",
+        "metric": "+28% growth rate",
+        "recommendedActions": [
+          "Establish food processing units in identified districts",
+          "Provide machinery and equipment support",
+          "Create market linkages with institutional buyers",
+          "Facilitate food safety certification"
+        ],
+        "districts": ["Saharanpur (UP)", "Pune (MH)", "Ahmedabad (GJ)"],
+        "priority": "high",
+        "category": "enterprise"
+      },
+      {
+        "id": "insight-003",
+        "title": "District E Credit Risk Alert",
+        "description": "Only 52% credit access with 11.2% overdue ratio in District E (Gaya, Bihar). Urgent intervention needed.",
+        "impact": "high",
+        "type": "alert",
+        "metric": "11.2% overdue ratio",
+        "recommendedActions": [
+          "Launch credit awareness campaigns",
+          "Implement loan recovery measures",
+          "Provide financial literacy training",
+          "Review lending criteria and processes"
+        ],
+        "priority": "urgent",
+        "affectedDistricts": ["Gaya (Bihar)"],
+        "category": "credit-finance"
+      },
+      {
+        "id": "insight-004",
+        "title": "Digital Sales Multiplier Effect",
+        "description": "Digital-enabled sellers earn 35% more (₹147K avg) than traditional sellers. Only 60% of trained members using digital platforms.",
+        "impact": "medium",
+        "type": "opportunity",
+        "metric": "+35% income boost",
+        "recommendedActions": [
+          "Incentivize digital platform adoption",
+          "Provide smartphone and internet subsidies",
+          "Offer advanced digital marketing training",
+          "Create success stories and peer learning programs"
+        ],
+        "priority": "medium",
+        "category": "market-linkage"
+      },
+      {
+        "id": "insight-005",
+        "title": "Seasonal Income Volatility",
+        "description": "October peak (₹1.05L) vs May trough (₹68K) shows 54% income variation. Off-season stabilization needed.",
+        "impact": "medium",
+        "type": "trend",
+        "metric": "54% seasonal variation",
+        "recommendedActions": [
+          "Promote non-seasonal enterprises",
+          "Facilitate crop diversification",
+          "Enable value addition and storage",
+          "Create off-season employment opportunities"
+        ],
+        "priority": "medium",
+        "category": "income"
+      },
+      {
+        "id": "insight-006",
+        "title": "Credit-Linked Income Premium",
+        "description": "Credit-linked households earn ₹1.12L vs ₹68K for non-linked - a 65% income premium. Only 65% have credit access.",
+        "impact": "high",
+        "type": "opportunity",
+        "metric": "+65% income boost",
+        "recommendedActions": [
+          "Expand credit linkage to remaining 35% households",
+          "Simplify credit application processes",
+          "Provide credit guarantee support",
+          "Create awareness about credit benefits"
+        ],
+        "priority": "high",
+        "category": "credit-finance"
+      },
+      {
+        "id": "insight-007",
+        "title": "Young Entrepreneur Underrepresentation",
+        "description": "Only 12% of participants are aged 18-25, despite showing 32% higher growth rates in enterprises.",
+        "impact": "low",
+        "type": "opportunity",
+        "metric": "12% youth participation",
+        "recommendedActions": [
+          "Launch youth-focused recruitment drives",
+          "Create age-appropriate training programs",
+          "Leverage social media for outreach",
+          "Provide startup support for young entrepreneurs"
+        ],
+        "priority": "low",
+        "category": "demographics"
+      },
+      {
+        "id": "insight-008",
+        "title": "Gujarat Performance Leadership",
+        "description": "Gujarat achieves 42.2% Lakhpati rate with ₹1.02L avg income. Best practices can be replicated in other states.",
+        "impact": "medium",
+        "type": "trend",
+        "metric": "42.2% achievement rate",
+        "recommendedActions": [
+          "Document Gujarat success factors",
+          "Organize cross-state learning visits",
+          "Replicate Gujarat model in similar contexts",
+          "Create state-to-state mentorship programs"
+        ],
+        "priority": "medium",
+        "category": "geographic"
+      }
+    ]
+  }
+}

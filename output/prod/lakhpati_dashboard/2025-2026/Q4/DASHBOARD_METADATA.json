@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "DASHBOARD_METADATA",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "national",
+    "state_code": null,
+    "generated_at": "2026-04-28T04:00:10Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": null,
+  "data": {
+    "dashboard_title": "Lakhpati Didi Dashboard",
+    "program": "National Rural Livelihoods Mission (NRLM)",
+    "available_financial_years": [
+      "2024-2025",
+      "2025-2026"
+    ],
+    "available_quarters": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "default_fy": "2025-2026",
+    "default_quarter": "Q4",
+    "income_threshold": 100000,
+    "currency": "INR",
+    "generated_at": "2026-04-28T04:00:10Z",
+    "source": "dummy",
+    "script_version": "1.0.0",
+    "schema_version": "1.0",
+    "row_counts": {
+      "fy_table": 5,
+      "states": 2,
+      "districts": 3,
+      "blocks": 3,
+      "panchayats": 3,
+      "villages": 3,
+      "members": 5
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "success",
+  "data": {
+    "marketLinkagePercent": 42,
+    "householdsLinked": 1344000,
+    "totalHouseholds": 3200000,
+    "avgSalesPerHousehold": 145000,
+    "totalSales": 195000000000,
+    "growth": 15.8,
+    "channels": [
+      {
+        "channel": "Local Markets",
+        "households": 672000,
+        "percentage": 50,
+        "avgSales": 120000
+      },
+      {
+        "channel": "Government Procurement",
+        "households": 403000,
+        "percentage": 30,
+        "avgSales": 165000
+      },
+      {
+        "channel": "Direct Sales",
+        "households": 269000,
+        "percentage": 20,
+        "avgSales": 185000
+      }
+    ]
+  }
+}

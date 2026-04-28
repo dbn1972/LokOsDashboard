@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "data": {
+    "cohorts": [
+      {
+        "quarters": "< 2 Quarters",
+        "count": 125000,
+        "percentage": 13.2,
+        "avgIncome": 118000,
+        "characteristics": "Fast achievers, high-value enterprises"
+      },
+      {
+        "quarters": "2-4 Quarters",
+        "count": 285000,
+        "percentage": 30.2,
+        "avgIncome": 110000,
+        "characteristics": "Credit-enabled growth, market linkages"
+      },
+      {
+        "quarters": "4-6 Quarters",
+        "count": 320000,
+        "percentage": 33.9,
+        "avgIncome": 105000,
+        "characteristics": "Steady growth, skill development"
+      },
+      {
+        "quarters": "6-8 Quarters",
+        "count": 165000,
+        "percentage": 17.5,
+        "avgIncome": 102000,
+        "characteristics": "Gradual progression, multiple income sources"
+      },
+      {
+        "quarters": "> 8 Quarters",
+        "count": 50000,
+        "percentage": 5.3,
+        "avgIncome": 101500,
+        "characteristics": "Slow but steady, seasonal enterprises"
+      }
+    ],
+    "avgTimeToAchievement": 4.8,
+    "medianTimeToAchievement": 4.2
+  }
+}

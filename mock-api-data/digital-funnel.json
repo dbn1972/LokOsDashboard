@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "data": {
+    "funnel": [
+      {
+        "stage": "Digital Awareness",
+        "value": 2850000,
+        "percentage": 100
+      },
+      {
+        "stage": "Digital Training",
+        "value": 2280000,
+        "percentage": 80
+      },
+      {
+        "stage": "Digital Adoption",
+        "value": 1938000,
+        "percentage": 85
+      },
+      {
+        "stage": "Digital Sales",
+        "value": 1163000,
+        "percentage": 60
+      },
+      {
+        "stage": "Regular Digital Users",
+        "value": 814000,
+        "percentage": 70
+      }
+    ],
+    "digitalAdoptionRate": 68,
+    "digitalSales": 120000000,
+    "avgDigitalSalesPerUser": 147000
+  }
+}

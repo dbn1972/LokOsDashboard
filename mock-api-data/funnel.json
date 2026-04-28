@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "data": {
+    "funnel": [
+      {
+        "stage": "Target PLDs",
+        "value": 3500000,
+        "percentage": 100
+      },
+      {
+        "stage": "PLDs Identified",
+        "value": 3200000,
+        "percentage": 91.4
+      },
+      {
+        "stage": "SHG Members",
+        "value": 2850000,
+        "percentage": 89.1
+      },
+      {
+        "stage": "Earning ₹50K-₹1L",
+        "value": 1520000,
+        "percentage": 53.3
+      },
+      {
+        "stage": "Current Lakhpati Didis",
+        "value": 945000,
+        "percentage": 62.2
+      }
+    ]
+  }
+}

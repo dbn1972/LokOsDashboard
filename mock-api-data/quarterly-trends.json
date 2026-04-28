@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "data": {
+    "quarters": [
+      {
+        "quarter": "Q1 FY 2025-26",
+        "lakhpatiDidis": 842000,
+        "avgIncome": 89000,
+        "credit": 33100000000,
+        "newEnterprises": 85000,
+        "startDate": "2025-04-01",
+        "endDate": "2025-06-30"
+      },
+      {
+        "quarter": "Q2 FY 2025-26",
+        "lakhpatiDidis": 885000,
+        "avgIncome": 91500,
+        "credit": 34500000000,
+        "newEnterprises": 92000,
+        "startDate": "2025-07-01",
+        "endDate": "2025-09-30"
+      },
+      {
+        "quarter": "Q3 FY 2025-26",
+        "lakhpatiDidis": 921000,
+        "avgIncome": 93000,
+        "credit": 35500000000,
+        "newEnterprises": 78000,
+        "startDate": "2025-10-01",
+        "endDate": "2025-12-31"
+      },
+      {
+        "quarter": "Q4 FY 2025-26",
+        "lakhpatiDidis": 945000,
+        "avgIncome": 94000,
+        "credit": 36200000000,
+        "newEnterprises": 68000,
+        "startDate": "2026-01-01",
+        "endDate": "2026-03-31"
+      }
+    ]
+  }
+}

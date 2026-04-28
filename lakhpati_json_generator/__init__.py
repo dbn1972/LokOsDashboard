@@ -1,0 +1,1 @@
+# Lakhpati Synapse JSON Generator

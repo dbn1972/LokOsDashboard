@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "data": {
+    "totalCreditMobilized": 36200000000,
+    "creditAccessPercent": 65,
+    "utilizationRate": 89,
+    "overdueRatio": 5.2,
+    "creditToIncomeRatio": 1.8,
+    "avgLoanAmount": 175000,
+    "householdsWithCredit": 2080000,
+    "totalHouseholds": 3200000,
+    "creditGrowth": 5.5
+  }
+}

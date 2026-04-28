@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "DISTRICT_LAKHPATI_OVERVIEW_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "district",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 85000,
+    "pld_members": 25000,
+    "verified_lakhpati": 22000,
+    "income_based_lakhpati": 3000,
+    "average_annual_income": 95000,
+    "total_annual_income": 8075000000,
+    "reporting_completion_percent": 91.0
+  },
+  "data": [
+    {
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "total_members": 85000,
+      "pld_members": 25000,
+      "verified_lakhpati": 22000,
+      "income_based_lakhpati": 3000,
+      "average_annual_income": 95000,
+      "reporting_completion_percent": 91.0
+    },
+    {
+      "district_id": "D002",
+      "district_name": "Varanasi",
+      "total_members": 72000,
+      "pld_members": 21000,
+      "verified_lakhpati": 18500,
+      "income_based_lakhpati": 2500,
+      "average_annual_income": 89000,
+      "reporting_completion_percent": 85.5
+    },
+    {
+      "district_id": "D003",
+      "district_name": "Agra",
+      "total_members": 68000,
+      "pld_members": 19500,
+      "verified_lakhpati": 17000,
+      "income_based_lakhpati": 2500,
+      "average_annual_income": 91000,
+      "reporting_completion_percent": 88.2
+    }
+  ]
+}

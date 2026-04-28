@@ -1,0 +1,41 @@
+version: '3.9'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=dev
+      - DATA_MODE=dummy
+      - AZURE_STORAGE_CONTAINER=lokos
+      - BLOB_BASE_PREFIX=prod/lakhpati_dashboard
+      - ENABLE_RAW_REPORT_ENDPOINT=false
+      - CACHE_TTL_SECONDS=300
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+    volumes:
+      # Mount dummy data for live editing without rebuild
+      - ./backend/app/data:/app/app/data:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    image: node:20-alpine
+    working_dir: /app
+    command: sh -c "npm install -g pnpm && pnpm install && pnpm dev --host"
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_BASE_URL=http://backend:8000
+    volumes:
+      - .:/app
+      - /app/node_modules
+    depends_on:
+      backend:
+        condition: service_healthy

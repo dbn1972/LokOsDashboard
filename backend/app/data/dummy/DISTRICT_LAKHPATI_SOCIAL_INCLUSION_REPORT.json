@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "DISTRICT_LAKHPATI_SOCIAL_INCLUSION_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "district",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 85000,
+    "pvtg_members": 4250,
+    "pwd_members": 2550,
+    "sc_st_members": 38250
+  },
+  "data": {
+    "social_category_distribution": [
+      {"category": "General", "members": 21250, "percent": 25.0, "lakhpati_members": 5100},
+      {"category": "OBC", "members": 25500, "percent": 30.0, "lakhpati_members": 5610},
+      {"category": "SC", "members": 29750, "percent": 35.0, "lakhpati_members": 5950},
+      {"category": "ST", "members": 8500, "percent": 10.0, "lakhpati_members": 1360}
+    ],
+    "pvtg_distribution": [
+      {"label": "PVTG Members", "members": 4250, "percent": 5.0, "lakhpati_members": 680},
+      {"label": "Non-PVTG Members", "members": 80750, "percent": 95.0, "lakhpati_members": 21340}
+    ],
+    "pwd_distribution": [
+      {"label": "PWD Members", "members": 2550, "percent": 3.0, "lakhpati_members": 408},
+      {"label": "Non-PWD Members", "members": 82450, "percent": 97.0, "lakhpati_members": 21612}
+    ],
+    "education_distribution": [
+      {"level": "Illiterate", "members": 17000, "percent": 20.0, "lakhpati_members": 2720},
+      {"level": "Primary (1-5)", "members": 25500, "percent": 30.0, "lakhpati_members": 5100},
+      {"level": "Middle (6-8)", "members": 21250, "percent": 25.0, "lakhpati_members": 5100},
+      {"level": "Secondary (9-10)", "members": 12750, "percent": 15.0, "lakhpati_members": 3570},
+      {"level": "Higher Secondary+", "members": 8500, "percent": 10.0, "lakhpati_members": 2550}
+    ],
+    "age_group_distribution": [
+      {"age_group": "18-25", "members": 8500, "percent": 10.0, "lakhpati_members": 1360},
+      {"age_group": "26-35", "members": 25500, "percent": 30.0, "lakhpati_members": 6120},
+      {"age_group": "36-45", "members": 29750, "percent": 35.0, "lakhpati_members": 7735},
+      {"age_group": "46-55", "members": 17000, "percent": 20.0, "lakhpati_members": 4080},
+      {"age_group": "56+", "members": 4250, "percent": 5.0, "lakhpati_members": 765}
+    ]
+  }
+}

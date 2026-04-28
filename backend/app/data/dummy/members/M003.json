@@ -1,0 +1,13 @@
+{
+  "meta": {"dashboard": "lakhpati_dashboard", "report_name": "MEMBER_M003", "financial_year": "2025-2026", "quarter": "Q4", "level": "member", "state_code": "UP", "generated_at": "2026-04-27T00:00:00Z", "schema_version": "1.0"},
+  "kpis": null,
+  "data": {
+    "profile": {"member_code": "M003", "member_name": "Radha Kumari", "age": 35, "gender": "Female", "social_category": "OBC", "education": "Primary (1-5)", "pvtg": false, "pwd": false, "active_status": "Active"},
+    "geography": {"state_id": "9", "state_name": "Uttar Pradesh", "district_id": "D001", "district_name": "Lucknow", "block_id": "B001", "block_name": "Sarojini Nagar", "panchayat_id": "P002", "panchayat_name": "Sitapur GP", "village_id": "V002", "village_name": "Sitapur"},
+    "shg": {"shg_code": "SHG002", "shg_name": "Pragati Mahila SHG", "shg_formation_date": "2019-06-01", "shg_grade": "B"},
+    "quarterly_income": {"q1_income": 22000, "q2_income": 24000, "q3_income": 26000, "q4_income": 26000, "annual_income": 98000, "quarters_entered": 4},
+    "livelihood_source_income": {"ah": 0, "af": 0, "cb": 98000, "ntfp": 0, "manufacturing": 0, "trading": 0, "services": 0, "wages": 0, "regular_source": 0, "farming": 98000, "non_farming": 0},
+    "livelihood_flags": {"involved_in_farming": true, "involved_in_non_farming": false, "involved_in_animal_husbandry": false, "involved_in_crop_based": true, "involved_in_aqua_farming": false, "involved_in_ntfp": false, "involved_in_manufacturing": false, "involved_in_trading": false, "involved_in_services": false, "involved_in_wages": false, "involved_in_regular_source": false},
+    "verification": {"is_lakhpati_verified": false, "is_pld": true, "pld_approve_date": "2025-07-20", "verification_date": null, "verified_by": null}
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "data": {
+    "sources": [
+      {
+        "source": "Farm Enterprises",
+        "count": 1344000,
+        "avgIncome": 85000,
+        "percentage": 42,
+        "growth": 12.5
+      },
+      {
+        "source": "Non-Farm Enterprises",
+        "count": 1120000,
+        "avgIncome": 98000,
+        "percentage": 35,
+        "growth": 18.3
+      },
+      {
+        "source": "Livestock & Dairy",
+        "count": 480000,
+        "avgIncome": 72000,
+        "percentage": 15,
+        "growth": 9.8
+      },
+      {
+        "source": "Other Sources",
+        "count": 256000,
+        "avgIncome": 68000,
+        "percentage": 8,
+        "growth": 6.2
+      }
+    ]
+  }
+}

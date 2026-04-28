@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "FILTER_MASTER",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "national",
+    "state_code": null,
+    "generated_at": "2026-04-28T04:00:09Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": null,
+  "data": {
+    "available_financial_years": [
+      "2025-2026",
+      "2024-2025"
+    ],
+    "available_quarters": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "default_fy": "2025-2026",
+    "default_quarter": "Q4",
+    "states": [
+      {
+        "state_code": "AP",
+        "state_name": "Andhra Pradesh"
+      },
+      {
+        "state_code": "UP",
+        "state_name": "Uttar Pradesh"
+      }
+    ],
+    "districts_by_state": {
+      "UP": [
+        {
+          "district_id": "D001",
+          "district_name": "Lucknow"
+        },
+        {
+          "district_id": "D002",
+          "district_name": "Varanasi"
+        }
+      ],
+      "AP": [
+        {
+          "district_id": "D003",
+          "district_name": "Visakhapatnam"
+        }
+      ]
+    },
+    "blocks_by_district": {
+      "D001": [
+        {
+          "block_id": "B001",
+          "block_name": "Sarojini Nagar"
+        }
+      ],
+      "D002": [
+        {
+          "block_id": "B002",
+          "block_name": "Arajiline"
+        }
+      ],
+      "D003": [
+        {
+          "block_id": "B003",
+          "block_name": "Bheemunipatnam"
+        }
+      ]
+    },
+    "livelihood_categories": [
+      "Animal Husbandry",
+      "Aqua Farming",
+      "Crop Based",
+      "NTFP",
+      "Manufacturing",
+      "Trading",
+      "Services",
+      "Wages",
+      "Regular Source",
+      "Farming",
+      "Non-Farming",
+      "Other"
+    ],
+    "social_categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "General",
+      "Unknown"
+    ],
+    "income_bands": [
+      "Below 50k",
+      "50k-1L",
+      "1L-2L",
+      "2L-5L",
+      "Above 5L"
+    ]
+  }
+}

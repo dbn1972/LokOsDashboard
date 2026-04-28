@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "data": {
+    "funnel": [
+      {
+        "stage": "Eligible",
+        "value": 2850000,
+        "percentage": 100
+      },
+      {
+        "stage": "Applied",
+        "value": 2420000,
+        "percentage": 84.9
+      },
+      {
+        "stage": "Approved",
+        "value": 2180000,
+        "percentage": 90.1
+      },
+      {
+        "stage": "Disbursed",
+        "value": 2080000,
+        "percentage": 95.4
+      },
+      {
+        "stage": "Utilized",
+        "value": 1851000,
+        "percentage": 89.0
+      }
+    ]
+  }
+}

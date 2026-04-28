@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "data": {
+    "classifications": [
+      {
+        "tier": "Aspirational",
+        "description": "Districts requiring intensive support",
+        "count": 45,
+        "avgAchievementRate": 18.5,
+        "characteristics": [
+          "Low credit access (<50%)",
+          "Low digital adoption (<40%)",
+          "High income volatility",
+          "Limited market linkages"
+        ],
+        "districts": [
+          "Gaya (Bihar)",
+          "Katihar (Bihar)",
+          "Bahraich (UP)",
+          "Budaun (UP)"
+        ]
+      },
+      {
+        "tier": "Developing",
+        "description": "Districts showing moderate progress",
+        "count": 82,
+        "avgAchievementRate": 28.7,
+        "characteristics": [
+          "Moderate credit access (50-65%)",
+          "Growing digital adoption (40-60%)",
+          "Improving market linkages",
+          "Mixed enterprise performance"
+        ],
+        "districts": [
+          "Patna (Bihar)",
+          "Murshidabad (WB)",
+          "Gorakhpur (UP)",
+          "Udaipur (RJ)"
+        ]
+      },
+      {
+        "tier": "Performing",
+        "description": "Districts with good progress",
+        "count": 68,
+        "avgAchievementRate": 36.2,
+        "characteristics": [
+          "Good credit access (65-75%)",
+          "Strong digital adoption (60-70%)",
+          "Established market linkages",
+          "Diversified enterprise base"
+        ],
+        "districts": [
+          "Pune (MH)",
+          "Saharanpur (UP)",
+          "Jaipur (RJ)",
+          "Bangalore Rural (KA)"
+        ]
+      },
+      {
+        "tier": "Leading",
+        "description": "Top-performing districts",
+        "count": 28,
+        "avgAchievementRate": 45.8,
+        "characteristics": [
+          "High credit access (>75%)",
+          "Excellent digital adoption (>70%)",
+          "Strong market linkages with premium buyers",
+          "High-value enterprises"
+        ],
+        "districts": [
+          "Ahmedabad (GJ)",
+          "Surat (GJ)",
+          "Chennai (TN)",
+          "Thane (MH)"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": "success",
+  "data": {
+    "categories": [
+      {
+        "category": "Food Processing",
+        "count": 285000,
+        "avgIncome": 125000,
+        "growth": 28
+      },
+      {
+        "category": "Handloom & Handicrafts",
+        "count": 245000,
+        "avgIncome": 98000,
+        "growth": 24
+      },
+      {
+        "category": "Dairy & Livestock",
+        "count": 420000,
+        "avgIncome": 82000,
+        "growth": 16
+      },
+      {
+        "category": "Retail & Trading",
+        "count": 195000,
+        "avgIncome": 105000,
+        "growth": 22
+      },
+      {
+        "category": "Agriculture",
+        "count": 680000,
+        "avgIncome": 75000,
+        "growth": 12
+      },
+      {
+        "category": "Tailoring & Garments",
+        "count": 165000,
+        "avgIncome": 88000,
+        "growth": 18
+      },
+      {
+        "category": "Beauty & Wellness",
+        "count": 92000,
+        "avgIncome": 112000,
+        "growth": 26
+      },
+      {
+        "category": "Others",
+        "count": 118000,
+        "avgIncome": 78000,
+        "growth": 14
+      }
+    ]
+  }
+}

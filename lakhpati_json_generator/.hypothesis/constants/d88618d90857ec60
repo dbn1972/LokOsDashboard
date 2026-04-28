@@ -1,0 +1,4 @@
+# file: /Users/debabratanayak_1/Documents/LokOS-dashboard-analytics/lakhpati_json_generator/transformers/quarterly_income_transformer.py
+# hypothesis_version: 6.141.1
+
+[0.0, 100, 100000, 'Q1', 'Q2', 'Q3', 'Q4', 'annual_income', 'approve_date', 'approved_records', 'average_income', 'district', 'income', 'lakhpati_on_track', 'member_code', 'members_reported', 'pending_records', 'period', 'period_fn', 'q1_approve_date', 'q1_income', 'q2_approve_date', 'q2_income', 'q3_approve_date', 'q3_income', 'q4_approve_date', 'q4_income', 'quarter', 'state', 'total_annual_income', 'total_income', 'total_members']

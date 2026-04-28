@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "MEMBER_LAKHPATI_SEARCH_INDEX",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "district",
+    "state_code": "UP",
+    "generated_at": "2026-04-28T04:00:10Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": null,
+  "data": [
+    {
+      "member_code": "M003",
+      "member_id": "3",
+      "member_name": "Radha Kumari",
+      "shg_code": "SHG002",
+      "shg_name": "Pragati SHG",
+      "state_id": "9",
+      "state_code": "UP",
+      "state_name": "Uttar Pradesh",
+      "district_id": "D002",
+      "district_name": "Varanasi",
+      "block_id": "B002",
+      "block_name": "Arajiline",
+      "panchayat_id": "P002",
+      "panchayat_name": "Sarnath GP",
+      "village_id": "V002",
+      "village_name": "Sarnath",
+      "annual_income": 98000.0,
+      "q1_income": 22000.0,
+      "q2_income": 24000.0,
+      "q3_income": 26000.0,
+      "q4_income": 26000.0,
+      "is_lakhpati_verified": false,
+      "is_pld": true,
+      "livelihood_type": "Crop Based",
+      "active_status": "Active"
+    }
+  ]
+}

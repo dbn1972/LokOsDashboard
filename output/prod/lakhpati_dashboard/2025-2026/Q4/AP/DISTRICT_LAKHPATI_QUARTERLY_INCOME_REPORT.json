@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "DISTRICT_LAKHPATI_QUARTERLY_INCOME_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "district",
+    "state_code": "AP",
+    "generated_at": "2026-04-28T04:00:09Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 2,
+    "total_annual_income": 222000.0,
+    "average_annual_income": 111000.0
+  },
+  "data": [
+    {
+      "quarter": "Q1",
+      "period": "Apr-Jun 2025",
+      "total_income": 50000.0,
+      "members_reported": 2,
+      "average_income": 25000.0,
+      "approved_records": 2,
+      "pending_records": 0,
+      "approval_completion_percent": 100.0,
+      "lakhpati_on_track": 1
+    },
+    {
+      "quarter": "Q2",
+      "period": "Jul-Sep 2025",
+      "total_income": 55000.0,
+      "members_reported": 2,
+      "average_income": 27500.0,
+      "approved_records": 2,
+      "pending_records": 0,
+      "approval_completion_percent": 100.0,
+      "lakhpati_on_track": 1
+    },
+    {
+      "quarter": "Q3",
+      "period": "Oct-Dec 2025",
+      "total_income": 60000.0,
+      "members_reported": 2,
+      "average_income": 30000.0,
+      "approved_records": 2,
+      "pending_records": 0,
+      "approval_completion_percent": 100.0,
+      "lakhpati_on_track": 1
+    },
+    {
+      "quarter": "Q4",
+      "period": "Jan-Mar 2026",
+      "total_income": 57000.0,
+      "members_reported": 2,
+      "average_income": 28500.0,
+      "approved_records": 1,
+      "pending_records": 1,
+      "approval_completion_percent": 50.0,
+      "lakhpati_on_track": 1
+    }
+  ]
+}

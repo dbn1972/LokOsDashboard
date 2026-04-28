@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "PANCHAYAT_LAKHPATI_OVERVIEW_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "panchayat",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 4200,
+    "pld_members": 1250,
+    "verified_lakhpati": 1100,
+    "income_based_lakhpati": 150,
+    "average_annual_income": 96000,
+    "reporting_completion_percent": 92.5
+  },
+  "data": [
+    {"panchayat_id": "P001", "panchayat_name": "Rampur GP", "block_id": "B001", "block_name": "Sarojini Nagar", "total_members": 1050, "pld_members": 310, "verified_lakhpati": 275, "income_based_lakhpati": 35, "average_annual_income": 97000, "reporting_completion_percent": 94.0},
+    {"panchayat_id": "P002", "panchayat_name": "Sitapur GP", "block_id": "B001", "block_name": "Sarojini Nagar", "total_members": 980, "pld_members": 290, "verified_lakhpati": 258, "income_based_lakhpati": 32, "average_annual_income": 95000, "reporting_completion_percent": 91.5},
+    {"panchayat_id": "P003", "panchayat_name": "Mohanganj GP", "block_id": "B001", "block_name": "Sarojini Nagar", "total_members": 920, "pld_members": 272, "verified_lakhpati": 240, "income_based_lakhpati": 32, "average_annual_income": 94000, "reporting_completion_percent": 90.2}
+  ]
+}

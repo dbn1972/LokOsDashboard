@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "STATE_LAKHPATI_QUARTERLY_INCOME_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "state",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_annual_income": 39100000000,
+    "average_annual_income": 92000,
+    "total_members": 425000,
+    "members_with_full_year_data": 371875,
+    "annual_reporting_completion_percent": 87.5
+  },
+  "data": [
+    {
+      "quarter": "Q1",
+      "period": "Apr-Jun 2025",
+      "total_income": 8602000000,
+      "members_reported": 361250,
+      "average_income": 23800,
+      "approval_completion_percent": 85.0,
+      "lakhpati_on_track": 89250
+    },
+    {
+      "quarter": "Q2",
+      "period": "Jul-Sep 2025",
+      "total_income": 9137500000,
+      "members_reported": 369750,
+      "average_income": 24700,
+      "approval_completion_percent": 87.0,
+      "lakhpati_on_track": 97500
+    },
+    {
+      "quarter": "Q3",
+      "period": "Oct-Dec 2025",
+      "total_income": 10413750000,
+      "members_reported": 378250,
+      "average_income": 27500,
+      "approval_completion_percent": 89.0,
+      "lakhpati_on_track": 104500
+    },
+    {
+      "quarter": "Q4",
+      "period": "Jan-Mar 2026",
+      "total_income": 10946750000,
+      "members_reported": 371875,
+      "average_income": 29450,
+      "approval_completion_percent": 87.5,
+      "lakhpati_on_track": 110000
+    }
+  ]
+}

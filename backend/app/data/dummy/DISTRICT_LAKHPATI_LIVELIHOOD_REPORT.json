@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "DISTRICT_LAKHPATI_LIVELIHOOD_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "district",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_livelihood_members": 78500,
+    "multi_livelihood_members": 26000,
+    "top_livelihood": "Animal Husbandry"
+  },
+  "data": [
+    {"livelihood_category": "Farming", "members_involved": 36000, "total_income": 2880000000, "average_income": 80000, "lakhpati_members": 8100},
+    {"livelihood_category": "Non-Farming", "members_involved": 18500, "total_income": 1665000000, "average_income": 90000, "lakhpati_members": 5550},
+    {"livelihood_category": "Animal Husbandry", "members_involved": 41000, "total_income": 4100000000, "average_income": 100000, "lakhpati_members": 11275},
+    {"livelihood_category": "Crop Based", "members_involved": 28000, "total_income": 2240000000, "average_income": 80000, "lakhpati_members": 6160},
+    {"livelihood_category": "Aqua Farming", "members_involved": 5400, "total_income": 594000000, "average_income": 110000, "lakhpati_members": 1890},
+    {"livelihood_category": "NTFP", "members_involved": 8200, "total_income": 656000000, "average_income": 80000, "lakhpati_members": 1640},
+    {"livelihood_category": "Manufacturing", "members_involved": 13200, "total_income": 1452000000, "average_income": 110000, "lakhpati_members": 4224},
+    {"livelihood_category": "Trading", "members_involved": 16000, "total_income": 1920000000, "average_income": 120000, "lakhpati_members": 5920},
+    {"livelihood_category": "Services", "members_involved": 10700, "total_income": 1284000000, "average_income": 120000, "lakhpati_members": 3852},
+    {"livelihood_category": "Wages", "members_involved": 23500, "total_income": 1645000000, "average_income": 70000, "lakhpati_members": 3525},
+    {"livelihood_category": "Regular Source", "members_involved": 7400, "total_income": 962000000, "average_income": 130000, "lakhpati_members": 2960}
+  ]
+}

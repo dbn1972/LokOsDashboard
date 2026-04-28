@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "data": {
+    "districts": [
+      {
+        "district": "District A (Saharanpur, UP)",
+        "state": "Uttar Pradesh",
+        "creditAccess": 82,
+        "overdueRatio": 2.5,
+        "riskLevel": "Low"
+      },
+      {
+        "district": "District B (Pune, MH)",
+        "state": "Maharashtra",
+        "creditAccess": 75,
+        "overdueRatio": 4.8,
+        "riskLevel": "Low"
+      },
+      {
+        "district": "District C (Patna, BR)",
+        "state": "Bihar",
+        "creditAccess": 68,
+        "overdueRatio": 6.2,
+        "riskLevel": "Medium"
+      },
+      {
+        "district": "District D (Murshidabad, WB)",
+        "state": "West Bengal",
+        "creditAccess": 58,
+        "overdueRatio": 8.5,
+        "riskLevel": "Medium"
+      },
+      {
+        "district": "District E (Gaya, BR)",
+        "state": "Bihar",
+        "creditAccess": 52,
+        "overdueRatio": 11.2,
+        "riskLevel": "High"
+      }
+    ]
+  }
+}

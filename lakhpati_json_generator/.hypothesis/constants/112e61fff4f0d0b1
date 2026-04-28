@@ -1,0 +1,4 @@
+# file: /Users/debabratanayak_1/Documents/LokOS-dashboard-analytics/lakhpati_json_generator/transformers/filter_transformer.py
+# hypothesis_version: 6.141.1
+
+['1L-2L', '2024-2025', '2L-5L', '50k-1L', 'Above 5L', 'Animal Husbandry', 'Aqua Farming', 'Below 50k', 'Crop Based', 'FILTER_MASTER', 'Farming', 'General', 'Manufacturing', 'NTFP', 'Non-Farming', 'OBC', 'Other', 'Q1', 'Q2', 'Q3', 'Q4', 'Regular Source', 'SC', 'ST', 'Services', 'Trading', 'Unknown', 'Wages', 'available_quarters', 'block_id', 'block_name', 'blocks_by_district', 'default_fy', 'default_quarter', 'district_id', 'district_name', 'districts_by_state', 'income_bands', 'records', 'social_categories', 'state_code', 'state_name', 'states']

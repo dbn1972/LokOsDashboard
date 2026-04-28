@@ -1,0 +1,117 @@
+{
+  "status": "success",
+  "data": {
+    "states": [
+      {
+        "name": "Uttar Pradesh",
+        "code": "UP",
+        "pldsIdentified": 425000,
+        "targetPLDs": 472000,
+        "lakhpatiDidis": 125000,
+        "income": 92000,
+        "creditAccess": 68,
+        "achievementRate": 29.4,
+        "growth": 8.5
+      },
+      {
+        "name": "Maharashtra",
+        "code": "MH",
+        "pldsIdentified": 385000,
+        "targetPLDs": 397000,
+        "lakhpatiDidis": 142000,
+        "income": 98000,
+        "creditAccess": 72,
+        "achievementRate": 36.9,
+        "growth": 12.3
+      },
+      {
+        "name": "West Bengal",
+        "code": "WB",
+        "pldsIdentified": 312000,
+        "targetPLDs": 335000,
+        "lakhpatiDidis": 98000,
+        "income": 89000,
+        "creditAccess": 64,
+        "achievementRate": 31.4,
+        "growth": 9.7
+      },
+      {
+        "name": "Bihar",
+        "code": "BR",
+        "pldsIdentified": 298000,
+        "targetPLDs": 325000,
+        "lakhpatiDidis": 82000,
+        "income": 85000,
+        "creditAccess": 58,
+        "achievementRate": 27.5,
+        "growth": 7.2
+      },
+      {
+        "name": "Madhya Pradesh",
+        "code": "MP",
+        "pldsIdentified": 275000,
+        "targetPLDs": 285000,
+        "lakhpatiDidis": 95000,
+        "income": 91000,
+        "creditAccess": 66,
+        "achievementRate": 34.5,
+        "growth": 10.8
+      },
+      {
+        "name": "Rajasthan",
+        "code": "RJ",
+        "pldsIdentified": 245000,
+        "targetPLDs": 258000,
+        "lakhpatiDidis": 88000,
+        "income": 93000,
+        "creditAccess": 69,
+        "achievementRate": 35.9,
+        "growth": 11.5
+      },
+      {
+        "name": "Gujarat",
+        "code": "GJ",
+        "pldsIdentified": 218000,
+        "targetPLDs": 225000,
+        "lakhpatiDidis": 92000,
+        "income": 102000,
+        "creditAccess": 75,
+        "achievementRate": 42.2,
+        "growth": 14.2
+      },
+      {
+        "name": "Karnataka",
+        "code": "KA",
+        "pldsIdentified": 195000,
+        "targetPLDs": 205000,
+        "lakhpatiDidis": 78000,
+        "income": 96000,
+        "creditAccess": 71,
+        "achievementRate": 40.0,
+        "growth": 13.1
+      },
+      {
+        "name": "Andhra Pradesh",
+        "code": "AP",
+        "pldsIdentified": 182000,
+        "targetPLDs": 192000,
+        "lakhpatiDidis": 72000,
+        "income": 94000,
+        "creditAccess": 70,
+        "achievementRate": 39.6,
+        "growth": 12.8
+      },
+      {
+        "name": "Tamil Nadu",
+        "code": "TN",
+        "pldsIdentified": 165000,
+        "targetPLDs": 172000,
+        "lakhpatiDidis": 68000,
+        "income": 99000,
+        "creditAccess": 73,
+        "achievementRate": 41.2,
+        "growth": 13.6
+      }
+    ]
+  }
+}

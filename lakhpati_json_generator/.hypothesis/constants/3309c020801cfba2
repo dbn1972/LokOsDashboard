@@ -1,0 +1,4 @@
+# file: /Users/debabratanayak_1/Documents/LokOS-dashboard-analytics/lakhpati_json_generator/transformers/base.py
+# hypothesis_version: 6.141.1
+
+['azure_synapse', 'dashboard', 'data', 'dummy', 'financial_year', 'generated_at', 'kpis', 'lakhpati_dashboard', 'level', 'meta', 'quarter', 'report_name', 'schema_version', 'source', 'state_code']

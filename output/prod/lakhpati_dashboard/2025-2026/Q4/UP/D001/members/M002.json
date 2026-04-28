@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "MEMBER_M002",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "member",
+    "state_code": "UP",
+    "generated_at": "2026-04-28T04:00:09Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": null,
+  "data": {
+    "profile": {
+      "member_code": "M002",
+      "member_id": "2",
+      "member_name": "Lakshmi Bai",
+      "age": 42,
+      "gender": "Female",
+      "social_category": "SC",
+      "education": "Middle",
+      "pvtg": true,
+      "pwd": false,
+      "active_status": "Active"
+    },
+    "geography": {
+      "state_id": "9",
+      "state_code": "UP",
+      "state_name": "Uttar Pradesh",
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "block_id": "B001",
+      "block_name": "Sarojini Nagar",
+      "panchayat_id": "P001",
+      "panchayat_name": "Rampur GP",
+      "village_id": "V001",
+      "village_name": "Rampur"
+    },
+    "shg": {
+      "shg_code": "SHG001",
+      "shg_name": "Shakti SHG"
+    },
+    "quarterly_income": {
+      "q1_income": 25000.0,
+      "q2_income": 27000.0,
+      "q3_income": 30000.0,
+      "q4_income": 30000.0,
+      "annual_income": 112000.0,
+      "quarters_entered": 4
+    },
+    "livelihood_source_income": {
+      "ah": 0.0,
+      "af": 0.0,
+      "cb": 0.0,
+      "ntfp": 0.0,
+      "manufacturing": 0.0,
+      "trading": 112000.0,
+      "services": 0.0,
+      "wages": 0.0,
+      "regular_source": 0.0
+    },
+    "livelihood_flags": {
+      "involved_in_farming": false,
+      "involved_in_non_farming": true,
+      "involved_in_other": false,
+      "involved_in_animal_husbandry": false,
+      "involved_in_crop_based": false,
+      "involved_in_aqua_farming": false,
+      "involved_in_ntfp": false,
+      "involved_in_manufacturing": false,
+      "involved_in_trading": true,
+      "involved_in_services": false,
+      "involved_in_wages": false,
+      "involved_in_regular_source": false
+    },
+    "verification": {
+      "is_lakhpati_verified": true,
+      "is_pld": true,
+      "pld_approve_date": "2025-08-10",
+      "is_income_lakhpati": true
+    }
+  }
+}

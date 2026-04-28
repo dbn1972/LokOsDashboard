@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "DISTRICT_LAKHPATI_SOCIAL_INCLUSION_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "district",
+    "state_code": "AP",
+    "generated_at": "2026-04-28T04:00:09Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 2,
+    "pvtg_members": 0,
+    "pwd_members": 0
+  },
+  "data": {
+    "social_category_distribution": [
+      {
+        "category": "General",
+        "members": 1,
+        "verified_lakhpati": 0,
+        "income_based_lakhpati": 0,
+        "average_annual_income": 87000.0,
+        "percent": 50.0
+      },
+      {
+        "category": "SC",
+        "members": 1,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 135000.0,
+        "percent": 50.0
+      }
+    ],
+    "pvtg_distribution": [
+      {
+        "category": "PVTG",
+        "members": 0,
+        "verified_lakhpati": 0,
+        "income_based_lakhpati": 0,
+        "average_annual_income": 0.0,
+        "percent": 0.0
+      },
+      {
+        "category": "Non-PVTG",
+        "members": 2,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 111000.0,
+        "percent": 100.0
+      }
+    ],
+    "pwd_distribution": [
+      {
+        "category": "PWD",
+        "members": 0,
+        "verified_lakhpati": 0,
+        "income_based_lakhpati": 0,
+        "average_annual_income": 0.0,
+        "percent": 0.0
+      },
+      {
+        "category": "Non-PWD",
+        "members": 2,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 111000.0,
+        "percent": 100.0
+      }
+    ],
+    "gender_distribution": [
+      {
+        "category": "Female",
+        "members": 2,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 111000.0,
+        "percent": 100.0
+      }
+    ],
+    "education_distribution": [
+      {
+        "category": "Higher Secondary",
+        "members": 1,
+        "verified_lakhpati": 0,
+        "income_based_lakhpati": 0,
+        "average_annual_income": 87000.0,
+        "percent": 50.0
+      },
+      {
+        "category": "Secondary",
+        "members": 1,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 135000.0,
+        "percent": 50.0
+      }
+    ],
+    "age_group_distribution": [
+      {
+        "category": "25-35",
+        "members": 1,
+        "verified_lakhpati": 0,
+        "income_based_lakhpati": 0,
+        "average_annual_income": 87000.0,
+        "percent": 50.0
+      },
+      {
+        "category": "36-45",
+        "members": 1,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 135000.0,
+        "percent": 50.0
+      }
+    ],
+    "active_status_distribution": [
+      {
+        "category": "Active",
+        "members": 2,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 111000.0,
+        "percent": 100.0
+      }
+    ]
+  }
+}

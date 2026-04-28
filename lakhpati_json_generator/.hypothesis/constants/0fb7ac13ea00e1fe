@@ -1,0 +1,4 @@
+# file: /Users/debabratanayak_1/Documents/LokOS-dashboard-analytics/lakhpati_json_generator/transformers/metadata_transformer.py
+# hypothesis_version: 6.141.1
+
+[100000, '2024-2025', '2025-2026', 'DASHBOARD_METADATA', 'INR', 'Q1', 'Q2', 'Q3', 'Q4', 'available_quarters', 'azure_synapse', 'block_id', 'blocks', 'currency', 'dashboard_title', 'default_fy', 'default_quarter', 'district_id', 'districts', 'dummy', 'fy_table', 'generated_at', 'income_threshold', 'member_code', 'members', 'panchayat_id', 'panchayats', 'program', 'row_counts', 'schema_version', 'script_version', 'source', 'state_code', 'states', 'village_id', 'villages']

@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "data": {
+    "totalPLDsIdentified": 3200000,
+    "targetPLDs": 3500000,
+    "currentLakhpatiDidis": 945000,
+    "avgIncome": 94000,
+    "medianIncome": 82000,
+    "totalCredit": 36200000000,
+    "creditAccessPercent": 65,
+    "marketLinkagePercent": 42,
+    "digitalSales": 120000000,
+    "digitalAdoptionRate": 68,
+    "lastUpdated": "2026-04-27T10:30:00Z"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "STATE_LAKHPATI_LIVELIHOOD_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "state",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_livelihood_members": 398000,
+    "multi_livelihood_members": 142000,
+    "top_livelihood": "Animal Husbandry"
+  },
+  "data": [
+    {
+      "livelihood_category": "Farming",
+      "members_involved": 185000,
+      "total_income": 14800000000,
+      "average_income": 80000,
+      "lakhpati_members": 42000
+    },
+    {
+      "livelihood_category": "Non-Farming",
+      "members_involved": 95000,
+      "total_income": 8550000000,
+      "average_income": 90000,
+      "lakhpati_members": 28000
+    },
+    {
+      "livelihood_category": "Animal Husbandry",
+      "members_involved": 210000,
+      "total_income": 21000000000,
+      "average_income": 100000,
+      "lakhpati_members": 58000
+    },
+    {
+      "livelihood_category": "Crop Based",
+      "members_involved": 145000,
+      "total_income": 11600000000,
+      "average_income": 80000,
+      "lakhpati_members": 32000
+    },
+    {
+      "livelihood_category": "Aqua Farming",
+      "members_involved": 28000,
+      "total_income": 3080000000,
+      "average_income": 110000,
+      "lakhpati_members": 9800
+    },
+    {
+      "livelihood_category": "NTFP",
+      "members_involved": 42000,
+      "total_income": 3360000000,
+      "average_income": 80000,
+      "lakhpati_members": 8400
+    },
+    {
+      "livelihood_category": "Manufacturing",
+      "members_involved": 68000,
+      "total_income": 7480000000,
+      "average_income": 110000,
+      "lakhpati_members": 22000
+    },
+    {
+      "livelihood_category": "Trading",
+      "members_involved": 82000,
+      "total_income": 9840000000,
+      "average_income": 120000,
+      "lakhpati_members": 31000
+    },
+    {
+      "livelihood_category": "Services",
+      "members_involved": 55000,
+      "total_income": 6600000000,
+      "average_income": 120000,
+      "lakhpati_members": 19800
+    },
+    {
+      "livelihood_category": "Wages",
+      "members_involved": 120000,
+      "total_income": 8400000000,
+      "average_income": 70000,
+      "lakhpati_members": 18000
+    },
+    {
+      "livelihood_category": "Regular Source",
+      "members_involved": 38000,
+      "total_income": 4940000000,
+      "average_income": 130000,
+      "lakhpati_members": 15200
+    }
+  ]
+}

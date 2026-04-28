@@ -1,0 +1,4 @@
+# file: /Users/debabratanayak_1/Documents/LokOS-dashboard-analytics/lakhpati_json_generator/transformers/overview_transformer.py
+# hypothesis_version: 6.141.1
+
+[0.0, 100, 'annual_income', 'block', 'block_id', 'block_name', 'district', 'district_id', 'district_name', 'is_income_lakhpati', 'is_verified_lakhpati', 'item', 'left', 'mean', 'member_code', 'national', 'nunique', 'panchayat', 'panchayat_id', 'panchayat_name', 'pld_members', 'pvtg', 'pvtg_members', 'pwd', 'pwd_members', 'quarters_entered', 'shg_code', 'state', 'state_code', 'state_id', 'state_name', 'sum', 'total_annual_income', 'total_members', 'total_shgs', 'verified_lakhpati', 'village', 'village_id', 'village_name']

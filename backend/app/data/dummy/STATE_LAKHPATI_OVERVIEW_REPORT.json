@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "STATE_LAKHPATI_OVERVIEW_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "state",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 425000,
+    "pld_members": 125000,
+    "verified_lakhpati": 110000,
+    "income_based_lakhpati": 15000,
+    "average_annual_income": 92000,
+    "total_annual_income": 39100000000,
+    "reporting_completion_percent": 87.5,
+    "total_shgs": 42500,
+    "active_members_percent": 94.2
+  },
+  "data": [
+    {
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "total_members": 85000,
+      "pld_members": 25000,
+      "verified_lakhpati": 22000,
+      "income_based_lakhpati": 3000,
+      "average_annual_income": 95000,
+      "reporting_completion_percent": 91.0
+    },
+    {
+      "district_id": "D002",
+      "district_name": "Varanasi",
+      "total_members": 72000,
+      "pld_members": 21000,
+      "verified_lakhpati": 18500,
+      "income_based_lakhpati": 2500,
+      "average_annual_income": 89000,
+      "reporting_completion_percent": 85.5
+    },
+    {
+      "district_id": "D003",
+      "district_name": "Agra",
+      "total_members": 68000,
+      "pld_members": 19500,
+      "verified_lakhpati": 17000,
+      "income_based_lakhpati": 2500,
+      "average_annual_income": 91000,
+      "reporting_completion_percent": 88.2
+    },
+    {
+      "district_id": "D004",
+      "district_name": "Kanpur",
+      "total_members": 78000,
+      "pld_members": 23000,
+      "verified_lakhpati": 20000,
+      "income_based_lakhpati": 3000,
+      "average_annual_income": 93500,
+      "reporting_completion_percent": 89.7
+    },
+    {
+      "district_id": "D005",
+      "district_name": "Allahabad",
+      "total_members": 65000,
+      "pld_members": 18500,
+      "verified_lakhpati": 16000,
+      "income_based_lakhpati": 2500,
+      "average_annual_income": 87000,
+      "reporting_completion_percent": 83.1
+    }
+  ]
+}

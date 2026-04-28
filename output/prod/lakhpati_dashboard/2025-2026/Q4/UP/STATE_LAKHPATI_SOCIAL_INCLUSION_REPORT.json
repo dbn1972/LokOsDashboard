@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "STATE_LAKHPATI_SOCIAL_INCLUSION_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "state",
+    "state_code": "UP",
+    "generated_at": "2026-04-28T04:00:09Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 3,
+    "pvtg_members": 1,
+    "pwd_members": 1
+  },
+  "data": {
+    "social_category_distribution": [
+      {
+        "category": "OBC",
+        "members": 2,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 111500.0,
+        "percent": 66.67
+      },
+      {
+        "category": "SC",
+        "members": 1,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 112000.0,
+        "percent": 33.33
+      }
+    ],
+    "pvtg_distribution": [
+      {
+        "category": "PVTG",
+        "members": 1,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 112000.0,
+        "percent": 33.33
+      },
+      {
+        "category": "Non-PVTG",
+        "members": 2,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 111500.0,
+        "percent": 66.67
+      }
+    ],
+    "pwd_distribution": [
+      {
+        "category": "PWD",
+        "members": 1,
+        "verified_lakhpati": 0,
+        "income_based_lakhpati": 0,
+        "average_annual_income": 98000.0,
+        "percent": 33.33
+      },
+      {
+        "category": "Non-PWD",
+        "members": 2,
+        "verified_lakhpati": 2,
+        "income_based_lakhpati": 2,
+        "average_annual_income": 118500.0,
+        "percent": 66.67
+      }
+    ],
+    "gender_distribution": [
+      {
+        "category": "Female",
+        "members": 3,
+        "verified_lakhpati": 2,
+        "income_based_lakhpati": 2,
+        "average_annual_income": 111666.66666666667,
+        "percent": 100.0
+      }
+    ],
+    "education_distribution": [
+      {
+        "category": "Middle",
+        "members": 1,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 112000.0,
+        "percent": 33.33
+      },
+      {
+        "category": "Primary",
+        "members": 2,
+        "verified_lakhpati": 1,
+        "income_based_lakhpati": 1,
+        "average_annual_income": 111500.0,
+        "percent": 66.67
+      }
+    ],
+    "age_group_distribution": [
+      {
+        "category": "25-35",
+        "members": 1,
+        "verified_lakhpati": 0,
+        "income_based_lakhpati": 0,
+        "average_annual_income": 98000.0,
+        "percent": 33.33
+      },
+      {
+        "category": "36-45",
+        "members": 2,
+        "verified_lakhpati": 2,
+        "income_based_lakhpati": 2,
+        "average_annual_income": 118500.0,
+        "percent": 66.67
+      }
+    ],
+    "active_status_distribution": [
+      {
+        "category": "Active",
+        "members": 3,
+        "verified_lakhpati": 2,
+        "income_based_lakhpati": 2,
+        "average_annual_income": 111666.66666666667,
+        "percent": 100.0
+      }
+    ]
+  }
+}

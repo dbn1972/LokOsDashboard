@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "VILLAGE_LAKHPATI_OVERVIEW_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "village",
+    "state_code": "UP",
+    "generated_at": "2026-04-28T04:00:10Z",
+    "source": "dummy",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 1,
+    "total_shgs": 1,
+    "pld_members": 1,
+    "verified_lakhpati": 0,
+    "income_based_lakhpati": 0,
+    "total_annual_income": 98000.0,
+    "average_annual_income": 98000.0,
+    "reporting_completion_percent": 100.0,
+    "pvtg_members": 0,
+    "pwd_members": 1
+  },
+  "data": [
+    {
+      "village_id": "V002",
+      "village_name": "Sarnath",
+      "total_members": 1,
+      "total_shgs": 1,
+      "pld_members": 1,
+      "verified_lakhpati": 0,
+      "income_based_lakhpati": 0,
+      "total_annual_income": 98000,
+      "average_annual_income": 98000.0,
+      "pvtg_members": 0,
+      "pwd_members": 1,
+      "reporting_completion_percent": 100.0
+    }
+  ]
+}

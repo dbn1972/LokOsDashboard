@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "MEMBER_M001",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "member",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": null,
+  "data": {
+    "profile": {
+      "member_code": "M001",
+      "member_name": "Sunita Devi",
+      "age": 38,
+      "gender": "Female",
+      "social_category": "OBC",
+      "education": "Primary (1-5)",
+      "pvtg": false,
+      "pwd": false,
+      "active_status": "Active"
+    },
+    "geography": {
+      "state_id": "9",
+      "state_name": "Uttar Pradesh",
+      "district_id": "D001",
+      "district_name": "Lucknow",
+      "block_id": "B001",
+      "block_name": "Sarojini Nagar",
+      "panchayat_id": "P001",
+      "panchayat_name": "Rampur Gram Panchayat",
+      "village_id": "V001",
+      "village_name": "Rampur"
+    },
+    "shg": {
+      "shg_code": "SHG001",
+      "shg_name": "Shakti Mahila SHG",
+      "shg_formation_date": "2018-04-15",
+      "shg_grade": "A"
+    },
+    "quarterly_income": {
+      "q1_income": 28000,
+      "q2_income": 30000,
+      "q3_income": 33000,
+      "q4_income": 34000,
+      "annual_income": 125000,
+      "quarters_entered": 4
+    },
+    "livelihood_source_income": {
+      "ah": 75000,
+      "af": 0,
+      "cb": 15000,
+      "ntfp": 0,
+      "manufacturing": 0,
+      "trading": 20000,
+      "services": 0,
+      "wages": 15000,
+      "regular_source": 0,
+      "farming": 0,
+      "non_farming": 35000
+    },
+    "livelihood_flags": {
+      "involved_in_farming": false,
+      "involved_in_non_farming": true,
+      "involved_in_animal_husbandry": true,
+      "involved_in_crop_based": true,
+      "involved_in_aqua_farming": false,
+      "involved_in_ntfp": false,
+      "involved_in_manufacturing": false,
+      "involved_in_trading": true,
+      "involved_in_services": false,
+      "involved_in_wages": true,
+      "involved_in_regular_source": false
+    },
+    "verification": {
+      "is_lakhpati_verified": true,
+      "is_pld": true,
+      "pld_approve_date": "2025-09-15",
+      "verification_date": "2026-01-20",
+      "verified_by": "Block Program Manager"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "VILLAGE_LAKHPATI_OVERVIEW_REPORT",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "village",
+    "state_code": "UP",
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": {
+    "total_members": 350,
+    "pld_members": 105,
+    "verified_lakhpati": 92,
+    "income_based_lakhpati": 13,
+    "average_annual_income": 97500,
+    "reporting_completion_percent": 95.0
+  },
+  "data": [
+    {"village_id": "V001", "village_name": "Rampur", "panchayat_id": "P001", "panchayat_name": "Rampur GP", "total_members": 120, "pld_members": 36, "verified_lakhpati": 32, "income_based_lakhpati": 4, "average_annual_income": 98000, "reporting_completion_percent": 96.0},
+    {"village_id": "V002", "village_name": "Sitapur", "panchayat_id": "P001", "panchayat_name": "Rampur GP", "total_members": 115, "pld_members": 34, "verified_lakhpati": 30, "income_based_lakhpati": 4, "average_annual_income": 97000, "reporting_completion_percent": 94.5},
+    {"village_id": "V003", "village_name": "Deoria", "panchayat_id": "P001", "panchayat_name": "Rampur GP", "total_members": 115, "pld_members": 35, "verified_lakhpati": 30, "income_based_lakhpati": 5, "average_annual_income": 97500, "reporting_completion_percent": 94.8}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "dashboard": "lakhpati_dashboard",
+    "report_name": "DASHBOARD_METADATA",
+    "financial_year": "2025-2026",
+    "quarter": "Q4",
+    "level": "national",
+    "state_code": null,
+    "generated_at": "2026-04-27T00:00:00Z",
+    "schema_version": "1.0"
+  },
+  "kpis": null,
+  "data": {
+    "available_financial_years": ["2024-2025", "2025-2026"],
+    "available_quarters": ["Q1", "Q2", "Q3", "Q4"],
+    "default_fy": "2025-2026",
+    "default_quarter": "Q4",
+    "dashboard_title": "Lakhpati Didi Dashboard",
+    "program": "National Rural Livelihoods Mission (NRLM)",
+    "income_threshold": 100000,
+    "currency": "INR"
+  }
+}
